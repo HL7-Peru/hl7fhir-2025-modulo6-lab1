@@ -1,0 +1,1188 @@
+{
+    "resourceType": "Bundle",
+    "id": "e967d5b1-29fe-48a9-8657-c9d4d859b6a8",
+    "meta": {
+        "lastUpdated": "2025-09-10T21:47:25.512+00:00"
+    },
+    "type": "history",
+    "total": 362,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/Procedure/_history"
+        },
+        {
+            "relation": "next",
+            "url": "https://hapi.fhir.org/baseR5/Procedure/_history?_count=20&_offset=20"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/809731",
+            "request": {
+                "method": "DELETE",
+                "url": "Procedure/809731/_history/3"
+            },
+            "response": {
+                "status": "200 OK",
+                "etag": "W/\"3\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/809727",
+            "request": {
+                "method": "DELETE",
+                "url": "Procedure/809727/_history/2"
+            },
+            "response": {
+                "status": "200 OK",
+                "etag": "W/\"2\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/809731",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "809731",
+                "meta": {
+                    "versionId": "2",
+                    "lastUpdated": "2025-09-10T21:11:11.720+00:00",
+                    "source": "#1w5uWfnQramz8GUN"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "55162003",
+                            "display": "Extracción de diente (procedimiento)"
+                        }
+                    ],
+                    "text": "Exodoncia"
+                },
+                "subject": {
+                    "reference": "Patient/example"
+                },
+                "note": [
+                    {
+                        "text": "Exodoncia de la pieza 1.6"
+                    }
+                ]
+            },
+            "request": {
+                "method": "PUT",
+                "url": "Procedure/809731/_history/2"
+            },
+            "response": {
+                "status": "200 OK",
+                "etag": "W/\"2\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/809731",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "809731",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-10T21:00:01.858+00:00",
+                    "source": "#5nveVZBsyRF0lQ56"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "55162003",
+                            "display": "Extracción de diente (procedimiento)"
+                        }
+                    ],
+                    "text": "Exodoncia"
+                },
+                "subject": {
+                    "reference": "Patient/example"
+                },
+                "note": [
+                    {
+                        "text": "Exodoncia de paciente en clínica universitaria"
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/809731/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/809728",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "809728",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-10T16:45:41.653+00:00",
+                    "source": "#SRJ8nAZuPqCNDAfq"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "55162003",
+                            "display": "Extracción de diente (procedimiento)"
+                        }
+                    ],
+                    "text": "Exodoncia"
+                },
+                "subject": {
+                    "reference": "Patient/example"
+                },
+                "note": [
+                    {
+                        "text": "Exodoncia de paciente en clínica universitaria"
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/809728/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/809727",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "809727",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-10T16:43:46.250+00:00",
+                    "source": "#995mmvdt2mPIgwB6"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "55162003",
+                            "display": "Extracción de diente (procedimiento)"
+                        }
+                    ],
+                    "text": "Exodoncia"
+                },
+                "subject": {
+                    "reference": "Patient/example"
+                },
+                "note": [
+                    {
+                        "text": "Exodoncia de paciente en clínica universitaria"
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/809727/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/Procedure176.1",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "Procedure176.1",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-08-31T13:56:35.589+00:00",
+                    "source": "#EgvcNXAM7WKuBSjb",
+                    "profile": [
+                        "https://elga.moped.at/StructureDefinition/MopedProcedure"
+                    ]
+                },
+                "extension": [
+                    {
+                        "url": "https://elga.moped.at/StructureDefinition/moped-ext-Leistungsanzahl",
+                        "valueUnsignedInt": 1
+                    }
+                ],
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "https://termgit.elga.gv.at/CodeSystem/lkat-bmsgpk-2025",
+                            "code": "JN020"
+                        }
+                    ]
+                },
+                "subject": {
+                    "reference": "Patient/Patient176"
+                },
+                "encounter": {
+                    "reference": "Encounter/Encounter176"
+                },
+                "occurrenceDateTime": "2025-01-01",
+                "performer": [
+                    {
+                        "actor": {
+                            "reference": "Organization/KHK999ABT16111111"
+                        }
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/Procedure176.1/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/794319",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "794319",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-04-27T06:47:42.399+00:00",
+                    "source": "#lK3vpb3IfGuopIuL",
+                    "profile": [
+                        "http://hl7.org.cn/fhir/connectathon/StructureDefinition/cn-operation"
+                    ]
+                },
+                "status": "preparation",
+                "category": [
+                    {
+                        "coding": [
+                            {
+                                "code": "387713003",
+                                "display": "外科手术"
+                            }
+                        ],
+                        "text": "手术"
+                    }
+                ],
+                "code": {
+                    "coding": [
+                        {
+                            "code": "1299000",
+                            "display": "阑尾残端切除术"
+                        }
+                    ]
+                },
+                "recorder": {
+                    "display": "韦一笑"
+                },
+                "performer": [
+                    {
+                        "function": {
+                            "text": "主刀医师"
+                        },
+                        "actor": {
+                            "display": "张三"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "I助"
+                        },
+                        "actor": {
+                            "display": "李四"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "II助"
+                        },
+                        "actor": {
+                            "display": "王五"
+                        }
+                    }
+                ],
+                "reason": [
+                    {
+                        "concept": {
+                            "coding": [
+                                {
+                                    "code": "U07.100x002",
+                                    "display": "新型冠状病毒感染"
+                                }
+                            ],
+                            "text": "术前诊断"
+                        }
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/794319/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/794318",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "794318",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-04-27T06:46:51.597+00:00",
+                    "source": "#KeXeAo6YBSCjlfSO",
+                    "profile": [
+                        "http://hl7.org.cn/fhir/connectathon/StructureDefinition/cn-operation"
+                    ]
+                },
+                "status": "preparation",
+                "category": [
+                    {
+                        "coding": [
+                            {
+                                "code": "387713003",
+                                "display": "外科手术"
+                            }
+                        ],
+                        "text": "手术"
+                    }
+                ],
+                "code": {
+                    "coding": [
+                        {
+                            "code": "1299000",
+                            "display": "阑尾残端切除术"
+                        }
+                    ]
+                },
+                "recorder": {
+                    "display": "韦一笑"
+                },
+                "performer": [
+                    {
+                        "function": {
+                            "text": "主刀医师"
+                        },
+                        "actor": {
+                            "display": "张三"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "I助"
+                        },
+                        "actor": {
+                            "display": "李四"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "II助"
+                        },
+                        "actor": {
+                            "display": "王五"
+                        }
+                    }
+                ],
+                "reason": [
+                    {
+                        "concept": {
+                            "coding": [
+                                {
+                                    "code": "U07.100x002",
+                                    "display": "新型冠状病毒感染"
+                                }
+                            ],
+                            "text": "术前诊断"
+                        }
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/794318/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/794317",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "794317",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-04-27T06:46:28.693+00:00",
+                    "source": "#hBHbWLoogmcSNb1T",
+                    "profile": [
+                        "http://hl7.org.cn/fhir/connectathon/StructureDefinition/cn-operation"
+                    ]
+                },
+                "status": "preparation",
+                "category": [
+                    {
+                        "coding": [
+                            {
+                                "code": "387713003",
+                                "display": "外科手术"
+                            }
+                        ],
+                        "text": "手术"
+                    }
+                ],
+                "code": {
+                    "coding": [
+                        {
+                            "code": "1299000",
+                            "display": "阑尾残端切除术"
+                        }
+                    ]
+                },
+                "recorder": {
+                    "display": "韦一笑"
+                },
+                "performer": [
+                    {
+                        "function": {
+                            "text": "主刀医师"
+                        },
+                        "actor": {
+                            "display": "张三"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "I助"
+                        },
+                        "actor": {
+                            "display": "李四"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "II助"
+                        },
+                        "actor": {
+                            "display": "王五"
+                        }
+                    }
+                ],
+                "reason": [
+                    {
+                        "concept": {
+                            "coding": [
+                                {
+                                    "code": "U07.100x002",
+                                    "display": "新型冠状病毒感染"
+                                }
+                            ],
+                            "text": "术前诊断"
+                        }
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/794317/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/794316",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "794316",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-04-27T06:32:39.655+00:00",
+                    "source": "#CFq3cXQyEsjNbrNX",
+                    "profile": [
+                        "http://hl7.org.cn/fhir/connectathon/StructureDefinition/cn-operation"
+                    ]
+                },
+                "status": "preparation",
+                "category": [
+                    {
+                        "coding": [
+                            {
+                                "code": "387713003",
+                                "display": "外科手术"
+                            }
+                        ],
+                        "text": "手术"
+                    }
+                ],
+                "code": {
+                    "coding": [
+                        {
+                            "code": "1299000",
+                            "display": "阑尾残端切除术"
+                        }
+                    ]
+                },
+                "recorder": {
+                    "display": "韦一笑"
+                },
+                "performer": [
+                    {
+                        "function": {
+                            "text": "主刀医师"
+                        },
+                        "actor": {
+                            "display": "张三"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "I助"
+                        },
+                        "actor": {
+                            "display": "李四"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "II助"
+                        },
+                        "actor": {
+                            "display": "王五"
+                        }
+                    }
+                ],
+                "reason": [
+                    {
+                        "concept": {
+                            "coding": [
+                                {
+                                    "code": "U07.100x002",
+                                    "display": "新型冠状病毒感染"
+                                }
+                            ],
+                            "text": "术前诊断"
+                        }
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/794316/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/794315",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "794315",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-04-27T06:32:31.339+00:00",
+                    "source": "#hRzyxavSPlinw0Iw",
+                    "profile": [
+                        "http://hl7.org.cn/fhir/connectathon/StructureDefinition/cn-operation"
+                    ]
+                },
+                "status": "preparation",
+                "category": [
+                    {
+                        "coding": [
+                            {
+                                "code": "387713003",
+                                "display": "外科手术"
+                            }
+                        ],
+                        "text": "手术"
+                    }
+                ],
+                "code": {
+                    "coding": [
+                        {
+                            "code": "1299000",
+                            "display": "阑尾残端切除术"
+                        }
+                    ]
+                },
+                "recorder": {
+                    "display": "韦一笑"
+                },
+                "performer": [
+                    {
+                        "function": {
+                            "text": "主刀医师"
+                        },
+                        "actor": {
+                            "display": "张三"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "I助"
+                        },
+                        "actor": {
+                            "display": "李四"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "II助"
+                        },
+                        "actor": {
+                            "display": "王五"
+                        }
+                    }
+                ],
+                "reason": [
+                    {
+                        "concept": {
+                            "coding": [
+                                {
+                                    "code": "U07.100x002",
+                                    "display": "新型冠状病毒感染"
+                                }
+                            ],
+                            "text": "术前诊断"
+                        }
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/794315/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/794314",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "794314",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-04-27T06:29:15.164+00:00",
+                    "source": "#E4mKcuOlEqyT8erk",
+                    "profile": [
+                        "http://hl7.org.cn/fhir/connectathon/StructureDefinition/cn-operation"
+                    ]
+                },
+                "status": "preparation",
+                "category": [
+                    {
+                        "coding": [
+                            {
+                                "code": "387713003",
+                                "display": "外科手术"
+                            }
+                        ],
+                        "text": "手术"
+                    }
+                ],
+                "code": {
+                    "coding": [
+                        {
+                            "code": "1299000",
+                            "display": "阑尾残端切除术"
+                        }
+                    ]
+                },
+                "recorder": {
+                    "display": "韦一笑"
+                },
+                "performer": [
+                    {
+                        "function": {
+                            "text": "主刀医师"
+                        },
+                        "actor": {
+                            "display": "张三"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "I助"
+                        },
+                        "actor": {
+                            "display": "李四"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "II助"
+                        },
+                        "actor": {
+                            "display": "王五"
+                        }
+                    }
+                ],
+                "reason": [
+                    {
+                        "concept": {
+                            "coding": [
+                                {
+                                    "code": "U07.100x002",
+                                    "display": "新型冠状病毒感染"
+                                }
+                            ],
+                            "text": "术前诊断"
+                        }
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/794314/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/794313",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "794313",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-04-27T03:55:07.867+00:00",
+                    "source": "#xvWOpDZtHWBuSmQW",
+                    "profile": [
+                        "http://hl7.org.cn/fhir/connectathon/StructureDefinition/cn-operation"
+                    ]
+                },
+                "status": "preparation",
+                "category": [
+                    {
+                        "coding": [
+                            {
+                                "code": "387713003",
+                                "display": "外科手术"
+                            }
+                        ],
+                        "text": "手术"
+                    }
+                ],
+                "code": {
+                    "coding": [
+                        {
+                            "code": "1299000",
+                            "display": "阑尾残端切除术"
+                        }
+                    ]
+                },
+                "recorder": {
+                    "display": "韦一笑"
+                },
+                "performer": [
+                    {
+                        "function": {
+                            "text": "主刀医师"
+                        },
+                        "actor": {
+                            "display": "张三"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "I助"
+                        },
+                        "actor": {
+                            "display": "李四"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "II助"
+                        },
+                        "actor": {
+                            "display": "王五"
+                        }
+                    }
+                ],
+                "reason": [
+                    {
+                        "concept": {
+                            "coding": [
+                                {
+                                    "code": "U07.100x002",
+                                    "display": "新型冠状病毒感染"
+                                }
+                            ],
+                            "text": "术前诊断"
+                        }
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/794313/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/790970",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "790970",
+                "meta": {
+                    "versionId": "18",
+                    "lastUpdated": "2025-04-02T09:52:23.227+00:00",
+                    "source": "#7tGfQHmSsDD3lOFk",
+                    "profile": [
+                        "http://hl7.org.cn/fhir/StructureDefinition/cn-operation"
+                    ]
+                },
+                "extension": [
+                    {
+                        "url": "http://hl7.org.cn/fhir/StructureDefinition/ext-surgical-incision-category",
+                        "valueCoding": {
+                            "code": "2",
+                            "display": "I类切口"
+                        }
+                    },
+                    {
+                        "url": "http://hl7.org.cn/fhir/StructureDefinition/ext-surgical-level",
+                        "valueCoding": {
+                            "code": "2",
+                            "display": "二级手术"
+                        }
+                    },
+                    {
+                        "url": "http://hl7.org.cn/fhir/StructureDefinition/ext-bloodLoss",
+                        "valueDecimal": 122.6
+                    }
+                ],
+                "basedOn": [
+                    {
+                        "reference": "ServiceRequest/770967"
+                    }
+                ],
+                "status": "completed",
+                "category": [
+                    {
+                        "coding": [
+                            {
+                                "code": "387713003",
+                                "display": "手术"
+                            }
+                        ],
+                        "text": "手术"
+                    }
+                ],
+                "code": {
+                    "coding": [
+                        {
+                            "code": "699000",
+                            "display": "阑尾残端切除术"
+                        }
+                    ]
+                },
+                "subject": {
+                    "reference": "Patient/1762",
+                    "display": "刘康"
+                },
+                "encounter": {
+                    "reference": "Encounter/673"
+                },
+                "occurrencePeriod": {
+                    "start": "2025-01-03T17:14:28.000Z"
+                },
+                "recorder": {
+                    "display": "韦一笑"
+                },
+                "performer": [
+                    {
+                        "function": {
+                            "text": "主刀医生"
+                        },
+                        "actor": {
+                            "display": "张默宇"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "巡回护士"
+                        },
+                        "actor": {
+                            "display": "马力"
+                        }
+                    },
+                    {
+                        "function": {
+                            "text": "器械护士"
+                        },
+                        "actor": {
+                            "display": "王晓"
+                        }
+                    }
+                ],
+                "location": {
+                    "display": "手术1室"
+                },
+                "reason": [
+                    {
+                        "concept": {
+                            "coding": [
+                                {
+                                    "code": "85189001",
+                                    "display": "急性阑尾炎"
+                                }
+                            ],
+                            "text": "术前诊断"
+                        }
+                    }
+                ],
+                "bodySite": [
+                    {
+                        "coding": [
+                            {
+                                "code": "48544008",
+                                "display": "右下腹"
+                            }
+                        ],
+                        "text": "右下腹"
+                    }
+                ],
+                "outcome": {
+                    "coding": [
+                        {
+                            "code": "385669000",
+                            "display": "成功"
+                        }
+                    ],
+                    "text": "成功"
+                }
+            },
+            "request": {
+                "method": "PUT",
+                "url": "Procedure/790970/_history/18"
+            },
+            "response": {
+                "status": "200 OK",
+                "etag": "W/\"18\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/cfsb1741261495440",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "cfsb1741261495440",
+                "meta": {
+                    "versionId": "2",
+                    "lastUpdated": "2025-03-10T11:40:55.329+00:00",
+                    "source": "#qZqvw9tcTU6WPzr2"
+                },
+                "text": {
+                    "status": "additional",
+                    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This is an example narrative.</div>"
+                },
+                "status": "preparation",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "70536003",
+                            "display": "Transplant of kidney (procedure)"
+                        }
+                    ]
+                },
+                "subject": {
+                    "reference": "Patient/cfsb1741095956223"
+                }
+            },
+            "request": {
+                "method": "PUT",
+                "url": "Procedure/cfsb1741261495440/_history/2"
+            },
+            "response": {
+                "status": "200 OK",
+                "etag": "W/\"2\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/cfsb1741251790684",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "cfsb1741251790684",
+                "meta": {
+                    "versionId": "2",
+                    "lastUpdated": "2025-03-10T11:40:55.329+00:00",
+                    "source": "#qZqvw9tcTU6WPzr2"
+                },
+                "text": {
+                    "status": "additional",
+                    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">This is an example narrative.</div>"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "302497006",
+                            "display": "Hemodialysis (procedure)"
+                        }
+                    ]
+                },
+                "subject": {
+                    "reference": "Patient/cfsb1741095956223"
+                },
+                "occurrenceDateTime": "2025-02-24"
+            },
+            "request": {
+                "method": "PUT",
+                "url": "Procedure/cfsb1741251790684/_history/2"
+            },
+            "response": {
+                "status": "200 OK",
+                "etag": "W/\"2\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/cfsb1741208334451",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "cfsb1741208334451",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-03-08T10:17:41.577+00:00",
+                    "source": "#oqv4RJfSOJ7sGTeW"
+                },
+                "status": "in-progress",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "302497006",
+                            "display": "Hemodialysis (procedure)"
+                        }
+                    ]
+                },
+                "subject": {
+                    "reference": "Patient/cfsb1741206945702"
+                },
+                "occurrenceDateTime": "2025-03-26"
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/cfsb1741208334451/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/cfsb1741356918679",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "cfsb1741356918679",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-03-07T15:29:26.266+00:00",
+                    "source": "#Qcd7jqrV62kTByby"
+                },
+                "text": {
+                    "status": "additional",
+                    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Haemodialysis</div>"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "302497006"
+                        }
+                    ],
+                    "text": "Hemodialysis (procedure)"
+                },
+                "subject": {
+                    "reference": "Patient/cfsb1741351457232"
+                },
+                "occurrenceDateTime": "2025-03-06",
+                "performer": [
+                    {
+                        "actor": {
+                            "reference": "Practitioner/cfsb1741356169920"
+                        }
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/cfsb1741356918679/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/cfsb1741356485138",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "cfsb1741356485138",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-03-07T15:29:26.266+00:00",
+                    "source": "#Qcd7jqrV62kTByby"
+                },
+                "text": {
+                    "status": "additional",
+                    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">haemodialysis</div>"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "302497006"
+                        }
+                    ],
+                    "text": "Hemodialysis (procedure)"
+                },
+                "subject": {
+                    "reference": "Patient/cfsb1741351457232"
+                },
+                "occurrenceDateTime": "2025-03-03",
+                "performer": [
+                    {
+                        "actor": {
+                            "reference": "Practitioner/cfsb1741356169920"
+                        }
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/cfsb1741356485138/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        }
+    ]
+}
