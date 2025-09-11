@@ -1,0 +1,51 @@
+{
+    "resourceType": "Bundle",
+    "id": "40b186c9-cd23-4e22-9774-0ec05e561cfc",
+    "meta": {
+        "lastUpdated": "2025-09-11T03:47:52.604+00:00"
+    },
+    "type": "searchset",
+    "total": 1,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/Procedure?patient=809402"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/809753",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "809753",
+                "meta": {
+                    "versionId": "2",
+                    "lastUpdated": "2025-09-11T03:46:06.964+00:00",
+                    "source": "#bPzqJJBHy0ShnvM7"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "55162003",
+                            "display": "Extracción de diente (procedimiento)"
+                        }
+                    ],
+                    "text": "Exodoncia"
+                },
+                "subject": {
+                    "reference": "Patient/809402"
+                },
+                "note": [
+                    {
+                        "text": "Exodoncia de la pieza 1.6."
+                    }
+                ]
+            },
+            "search": {
+                "mode": "match"
+            }
+        }
+    ]
+}
