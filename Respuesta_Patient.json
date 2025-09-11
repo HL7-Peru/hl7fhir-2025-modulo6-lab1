@@ -1,0 +1,36 @@
+{
+    "resourceType": "Patient",
+    "id": "809785",
+    "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-09-11T19:40:43.574+00:00",
+        "source": "#lY2xW8goI8VsUl5N"
+    },
+    "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div class=\"hapiHeaderText\">Juan <b>PEREZ </b></div><table class=\"hapiPropertyTable\"><tbody><tr><td>Identifier</td><td>MRN-000123</td></tr><tr><td>Date of birth</td><td><span>12 May 1980</span></td></tr></tbody></table></div>"
+    },
+    "identifier": [
+        {
+            "system": "http://clinicadental.example.org/ids/patients",
+            "value": "MRN-000123"
+        }
+    ],
+    "name": [
+        {
+            "family": "Perez",
+            "given": [
+                "Juan"
+            ]
+        }
+    ],
+    "telecom": [
+        {
+            "system": "phone",
+            "value": "90621544",
+            "use": "mobile"
+        }
+    ],
+    "gender": "male",
+    "birthDate": "1980-05-12"
+}

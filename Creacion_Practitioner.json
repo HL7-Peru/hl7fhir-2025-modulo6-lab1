@@ -1,0 +1,31 @@
+{
+  "resourceType": "Practitioner",
+  "id": "dr-456",
+  "identifier": [
+    {
+      "system": "http://clinicadental.example.org/ids/practitioners",
+      "value": "DR456"
+    }
+  ],
+  "name": [
+    {
+      "family": "Lopez",
+      "given": ["Ana"],
+      "prefix": ["Dra."]
+    }
+  ],
+  "qualification": [
+    {
+      "code": {
+        "text": "Odontóloga"
+      }
+    }
+  ],
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "969714324",
+      "use": "work"
+    }
+  ]
+}

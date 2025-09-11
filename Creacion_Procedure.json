@@ -1,0 +1,86 @@
+{
+  "resourceType": "Procedure",
+  "id": "exodoncia-001",
+  "meta": {
+    "profile": [
+      "http://example.org/fhir/StructureDefinition/ProcedureDentalHospital"
+    ]
+  },
+  "status": "completed",
+  "statusReason": {
+    "text": "Procedimiento exitoso sin complicaciones"
+  },
+  "category": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/procedure-category",
+        "code": "surgical",
+        "display": "Surgical"
+      }
+    ],
+    "text": "Odontología"
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "80146002",
+        "display": "Tooth extraction"
+      },
+      {
+        "system": "http://example.org/fhir/CodeSystem/procedimientosDentales",
+        "code": "EXO-01",
+        "display": "Exodoncia"
+      }
+    ],
+    "text": "Exodoncia (extracción dental)"
+  },
+  "subject": {
+    "reference": "Patient/809785",
+    "display": "Perez, Juan (Paciente)"
+  },
+  "encounter": {
+    "reference": "Encounter/809787"
+  },
+  "performedDateTime": "2025-09-11T09:00:00-05:00",
+  "performer": [
+    {
+      "actor": {
+        "reference": "Practitioner/809783",
+        "display": "Dra. Ana López"
+      },
+      "role": {
+        "text": "Odontólogo responsable"
+      }
+    }
+  ],
+  "reasonCode": [
+    {
+      "text": "Dolor e infección en pieza 36"
+    }
+  ],
+  "bodySite": [
+    {
+      "text": "Pieza dental 36 (mandíbula inferior izquierda)"
+    }
+  ],
+  "outcome": {
+    "text": "Extracción completa. Hemostasia lograda. Indicaciones post-operatorias entregadas."
+  },
+  "note": [
+    {
+      "authorReference": {
+        "reference": "Practitioner/dr-456",
+        "display": "Dra. Ana López"
+      },
+      "time": "2025-09-11T09:45:00-05:00",
+      "text": "Paciente toleró procedimiento. Se prescribió analgésico y enjuague antiséptico."
+    }
+  ],
+  "identifier": [
+    {
+      "system": "http://clinicadental.example.org/procedures",
+      "value": "EXO-20250911-0001"
+    }
+  ]
+}
