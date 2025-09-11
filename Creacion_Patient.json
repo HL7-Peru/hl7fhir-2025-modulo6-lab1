@@ -1,0 +1,25 @@
+{
+  "resourceType": "Patient",
+  "id": "example-123",
+  "identifier": [
+    {
+      "system": "http://clinicadental.example.org/ids/patients",
+      "value": "MRN-000123"
+    }
+  ],
+  "name": [
+    {
+      "family": "Perez",
+      "given": ["Juan"]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1980-05-12",
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "90621544",
+      "use": "mobile"
+    }
+  ]
+}

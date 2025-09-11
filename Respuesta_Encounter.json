@@ -1,0 +1,19 @@
+{
+    "resourceType": "Encounter",
+    "id": "809787",
+    "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-09-11T19:53:12.359+00:00",
+        "source": "#tx6D1bxcZo3tnPNV"
+    },
+    "status": "in-progress",
+    "type": [
+        {
+            "text": "Consulta odontológica / procedimiento"
+        }
+    ],
+    "subject": {
+        "reference": "Patient/809785",
+        "display": "Perez, Juan"
+    }
+}
