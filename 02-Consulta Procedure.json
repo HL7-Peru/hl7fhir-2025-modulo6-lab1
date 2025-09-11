@@ -1,0 +1,28 @@
+{
+    "resourceType": "Procedure",
+    "id": "809753",
+    "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-09-11T02:24:08.044+00:00",
+        "source": "#P0Tli8RosMMjCHwI"
+    },
+    "status": "completed",
+    "code": {
+        "coding": [
+            {
+                "system": "http://snomed.info/sct",
+                "code": "55162003",
+                "display": "Extracción de diente (procedimiento)"
+            }
+        ],
+        "text": "Exodoncia"
+    },
+    "subject": {
+        "reference": "Patient/809402"
+    },
+    "note": [
+        {
+            "text": "Exodoncia de paciente en clínica universitaria"
+        }
+    ]
+}
