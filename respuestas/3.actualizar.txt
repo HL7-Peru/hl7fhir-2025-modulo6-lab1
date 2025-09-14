@@ -1,0 +1,28 @@
+{
+    "resourceType": "Procedure",
+    "id": "809915",
+    "meta": {
+        "versionId": "2",
+        "lastUpdated": "2025-09-14T02:10:32.462+00:00",
+        "source": "#j9GRT2QgJiEylExt"
+    },
+    "status": "completed",
+    "code": {
+        "coding": [
+            {
+                "system": "http://snomed.info/sct",
+                "code": "55162003",
+                "display": "Extracción de diente (procedimiento)"
+            }
+        ],
+        "text": "Exodoncia"
+    },
+    "subject": {
+        "reference": "Patient/example"
+    },
+    "note": [
+        {
+            "text": "Exodoncia de la pieza 1.6"
+        }
+    ]
+}

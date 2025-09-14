@@ -1,0 +1,23 @@
+{
+  "resourceType": "Procedure",
+  "status": "completed",
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "55162003",
+        "display": "Extracción de diente (procedimiento)"
+      }
+    ],
+    "text": "Exodoncia"
+  },
+  "subject": {
+    "reference": "Patient/example"
+  },
+  "performedDateTime": "2025-09-08T10:00:00+02:00",
+  "note": [
+    {
+      "text": "Exodoncia de paciente en clínica universitaria"
+    }
+  ]
+}
