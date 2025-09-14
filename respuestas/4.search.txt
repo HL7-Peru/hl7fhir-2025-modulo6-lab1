@@ -1,0 +1,15 @@
+{
+    "resourceType": "Bundle",
+    "id": "1ecc2224-78ac-4467-90de-1951098257a1",
+    "meta": {
+        "lastUpdated": "2025-09-14T02:22:36.477+00:00"
+    },
+    "type": "searchset",
+    "total": 0,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/Procedure?patient=1234567"
+        }
+    ]
+}

@@ -1,0 +1,95 @@
+{
+    "resourceType": "Bundle",
+    "id": "b7d6f752-74a8-45f2-969a-58773450e600",
+    "meta": {
+        "lastUpdated": "2025-09-14T02:25:21.018+00:00"
+    },
+    "type": "history",
+    "total": 2,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/Procedure/809915/_history"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/809915",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "809915",
+                "meta": {
+                    "versionId": "2",
+                    "lastUpdated": "2025-09-14T02:10:32.462+00:00",
+                    "source": "#j9GRT2QgJiEylExt"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "55162003",
+                            "display": "Extracción de diente (procedimiento)"
+                        }
+                    ],
+                    "text": "Exodoncia"
+                },
+                "subject": {
+                    "reference": "Patient/example"
+                },
+                "note": [
+                    {
+                        "text": "Exodoncia de la pieza 1.6"
+                    }
+                ]
+            },
+            "request": {
+                "method": "PUT",
+                "url": "Procedure/809915/_history/2"
+            },
+            "response": {
+                "status": "200 OK",
+                "etag": "W/\"2\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/809915",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "809915",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-14T01:51:00.709+00:00",
+                    "source": "#nMidxDY4K7vvaJWu"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "55162003",
+                            "display": "Extracción de diente (procedimiento)"
+                        }
+                    ],
+                    "text": "Exodoncia"
+                },
+                "subject": {
+                    "reference": "Patient/example"
+                },
+                "note": [
+                    {
+                        "text": "Exodoncia de paciente en clínica universitaria"
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/809915/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        }
+    ]
+}
