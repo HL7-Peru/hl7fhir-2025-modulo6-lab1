@@ -1,0 +1,106 @@
+{
+    "resourceType": "Bundle",
+    "id": "ba56c7c2-7090-48fb-a564-31553b6da62e",
+    "meta": {
+        "lastUpdated": "2025-09-22T20:46:57.560+00:00"
+    },
+    "type": "history",
+    "total": 3,
+    "link": [
+        {
+            "relation": "self",
+            "url": "https://hapi.fhir.org/baseR5/Procedure/810645/_history"
+        }
+    ],
+    "entry": [
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/810645",
+            "request": {
+                "method": "DELETE",
+                "url": "Procedure/810645/_history/3"
+            },
+            "response": {
+                "status": "200 OK",
+                "etag": "W/\"3\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/810645",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "810645",
+                "meta": {
+                    "versionId": "2",
+                    "lastUpdated": "2025-09-22T20:44:31.128+00:00",
+                    "source": "#yg7QB9pBlalHkDwV"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "55162003",
+                            "display": "Extracción de diente (procedimiento)"
+                        }
+                    ],
+                    "text": "Exodoncia"
+                },
+                "subject": {
+                    "reference": "Patient/example"
+                },
+                "note": [
+                    {
+                        "text": "Exodoncia de la pieza 1.6"
+                    }
+                ]
+            },
+            "request": {
+                "method": "PUT",
+                "url": "Procedure/810645/_history/2"
+            },
+            "response": {
+                "status": "200 OK",
+                "etag": "W/\"2\""
+            }
+        },
+        {
+            "fullUrl": "https://hapi.fhir.org/baseR5/Procedure/810645",
+            "resource": {
+                "resourceType": "Procedure",
+                "id": "810645",
+                "meta": {
+                    "versionId": "1",
+                    "lastUpdated": "2025-09-22T20:41:27.864+00:00",
+                    "source": "#zvi2CRTsLoXP89Kr"
+                },
+                "status": "completed",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://snomed.info/sct",
+                            "code": "55162003",
+                            "display": "Extracción de diente (procedimiento)"
+                        }
+                    ],
+                    "text": "Exodoncia"
+                },
+                "subject": {
+                    "reference": "Patient/example"
+                },
+                "note": [
+                    {
+                        "text": "Exodoncia de paciente en clínica universitaria"
+                    }
+                ]
+            },
+            "request": {
+                "method": "POST",
+                "url": "Procedure/810645/_history/1"
+            },
+            "response": {
+                "status": "201 Created",
+                "etag": "W/\"1\""
+            }
+        }
+    ]
+}
